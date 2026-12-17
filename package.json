@@ -30,7 +30,7 @@
     "@babel/register": "^7.23.7",
     "@toruslabs/config": "^2.0.2",
     "@toruslabs/eslint-config-typescript": "^3.0.3",
-    "@toruslabs/torus-scripts": "^5.1.0",
+    "@toruslabs/torus-scripts": "^9.0.3",
     "@types/chai": "^4.3.11",
     "@types/faker": "^5.5.9",
     "@types/jsonwebtoken": "^9.0.5",
